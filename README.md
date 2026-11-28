@@ -4,7 +4,7 @@
 
 Ce projet de Machine Learning vise à identifier précocement les élèves présentant un risque d'échec scolaire afin de permettre aux établissements d'intervenir à temps et de proposer un accompagnement pédagogique adapté.
 
-Le projet utilise le dataset **Student Performance** provenant de l'UCI Machine Learning Repository.
+Le projet utilise le jeu de données **Student Performance** provenant de l'UCI Machine Learning Repository.
 
 ## 🎯 Objectifs
 
@@ -14,7 +14,7 @@ Le projet utilise le dataset **Student Performance** provenant de l'UCI Machine 
 - Détecter les élèves à risque dès le début de l'année scolaire.
 - Développer une application web permettant de réaliser des prédictions à partir d'un fichier CSV.
 
-## 📂 Dataset
+## 📂 Jeu de données
 
 - Source : UCI Machine Learning Repository
 - Dataset : Student Performance
@@ -34,7 +34,7 @@ La variable cible est construite à partir de G3 :
 3. Prétraitement avec `SimpleImputer`, `StandardScaler`, `OneHotEncoder` et `ColumnTransformer`.
 4. Division des données en ensembles d'entraînement et de test.
 5. Comparaison de plusieurs algorithmes.
-6. Validation croisée stratifiée à 5 folds.
+6. Validation croisée stratifiée à 5 plis.
 7. Optimisation du modèle et du seuil de décision.
 8. Déploiement d'une application avec Streamlit.
 
@@ -64,21 +64,22 @@ Le modèle a détecté 9 élèves en situation d'échec parmi les 20 élèves co
 
 L'application permet d'importer un fichier CSV et d'obtenir une prédiction pour chaque élève.
 
-Application déployée : https://reussite-etudiants.streamlit.app/
+Application déployée : [https://reussite-etudiants.streamlit.app/](https://reussite-etudiants.streamlit.app/)
 
 ## 🛠️ Technologies utilisées
 
 - Python
 - Pandas
 - NumPy
-- Matplotlib / Seaborn
+- Matplotlib
+- Seaborn
 - Scikit-learn
 - Joblib
 - Streamlit
 
 ## ⚠️ Limites du projet
 
-- Le dataset concerne des élèves portugais et ne représente pas nécessairement tous les systèmes éducatifs.
+- Le jeu de données concerne des élèves portugais et n'est pas nécessairement représentatif de tous les systèmes éducatifs.
 - Les classes sont déséquilibrées.
 - Les variables sensibles, comme le sexe et la situation familiale, peuvent introduire des biais.
 - Le rappel de la classe Échec reste limité.
