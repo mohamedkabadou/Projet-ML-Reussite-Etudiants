@@ -95,8 +95,9 @@ Les prédictions constituent une aide à l'identification des élèves nécessit
 - Tester d'autres algorithmes.
 - Ajouter des fonctionnalités de suivi pédagogique.
 
-## 👨‍💻 Auteur
+## 👨‍💻 Auteurs
 
 **Mohamed Kabadou**
+**Nour Krid**
 
 Projet académique de Machine Learning.
